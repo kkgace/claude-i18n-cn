@@ -1,0 +1,14 @@
+{
+  "__created_at": "2026-01-01T00:00:00.000Z",
+  "locale": "zh-Hans",
+  "__account_profile": {
+    "conversation_preferences": "keep {\"locale\": 1} 原样",
+    "locale": "de-DE",
+    "work_function": "x"
+  },
+  "other": {
+    "__account_profile": {
+      "locale": "zh-Hans"
+    }
+  }
+}

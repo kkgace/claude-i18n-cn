@@ -1,0 +1,5 @@
+{
+    "custom" :  { "allowDevTools": true },
+    "allowDevTools" :  false ,
+    "tail": [ 1, 2 ]
+}

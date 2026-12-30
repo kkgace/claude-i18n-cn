@@ -1,0 +1,47 @@
+# Local backups and build output
+/.backup/
+/dist/
+/obj/
+/out/
+*.exe
+*.pdb
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+*.log.*
+/logs/
+
+# Secrets and key files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.snk
+*.ppk
+id_rsa
+id_ed25519
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store

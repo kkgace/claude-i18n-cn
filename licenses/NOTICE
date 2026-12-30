@@ -1,0 +1,20 @@
+Third-party notices
+
+claude-desktop-zh-cn
+  Project:  https://github.com/javaht/claude-desktop-zh-cn
+  Version:  1.4.39
+  Commit:   b57e76e692bf255ec2356dfd018f521e9a6c1d1e
+  License:  MIT, Copyright (c) 2025 javaht (see javaht-LICENSE.txt)
+
+The Simplified Chinese strings in data/zh-Hans.json are taken from these
+files in that project's resources directory:
+  frontend-zh-CN.json
+  frontend-js-zh-CN.json
+  dynamic-zh-CN.json
+
+Changes made for this plugin: the files were merged into one catalog,
+invalid or incompatible messages were repaired or removed, dynamic messages
+were also stored under the keys the app looks up, and 3 corrected and
+240 additional translations were added (tools/dict_overrides.json).
+
+Claude is a trademark of Anthropic; this project is unofficial.

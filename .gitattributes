@@ -1,0 +1,27 @@
+# Normalize line endings in the repo; check out LF unless stated below.
+* text=auto eol=lf
+
+# Windows scripts and sources
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.cs text eol=crlf
+*.manifest text eol=crlf
+
+# tools/build_dict.py writes these with LF and reports the dictionary's sha256.
+*.json text eol=lf
+/licenses/** text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.exe binary
+*.zip binary
+*.gz binary
+
+# Fixtures keep their exact bytes: the profile tests expect LF in some files
+# and CRLF in others. Keep this last so it overrides the rules above.
+/tests/**/fixtures/** -text !eol

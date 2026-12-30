@@ -1,0 +1,19 @@
+{
+	"webCacheSetAside": {
+		"locale": "zh-Hans",
+		"note": "\"locale\": \"zh-Hans\""
+	},
+	"first_launch_at": 1767000000000,
+	"locale": "ja-JP",
+	"ratio": -1.50e+3,
+	"list": [
+		{
+			"locale": "fr-FR"
+		},
+		[],
+		{},
+		null,
+		true
+	],
+	"path": "C:\\Users\\测试\\tool.exe"
+}
