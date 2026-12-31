@@ -24,6 +24,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 - `dist\ClaudeI18n.exe`：主程序，已内置脚本和词典
 - `dist\停用中文插件.cmd`：一键停用脚本
+- `dist\LICENSE`：本项目的 MIT 许可证
 - `dist\licenses\`：第三方许可证
 
 可用 `-OutDir <dir>` 指定其他输出目录，例如 `powershell -ExecutionPolicy Bypass -File build.ps1 -OutDir out`。
@@ -127,15 +128,16 @@ python tools/validate_dict.py [--ion path/to/ion-dist] [file]
 | `data/` | 简体中文词典 |
 | `tools/` | 词典生成与校验工具 |
 | `tests/` | 自动化测试 |
+| `LICENSE` | 本项目的 MIT 许可证 |
 | `licenses/` | 第三方许可证与声明 |
 | `scripts/` | 一键停用脚本 |
 | `docs/` | 测试结果与截图 |
 
 ## 致谢与许可
 
-词典基于 [javaht/claude-desktop-zh-cn](https://github.com/javaht/claude-desktop-zh-cn) 1.4.39（MIT 许可，Copyright (c) 2025 javaht）。本项目合并并校验了其中的译文，修正了导航按钮“Forward”等 3 处译法，并补充 240 条。许可证和改动说明见 [licenses/](licenses/)。
+本项目以 MIT 许可证发布，见 [LICENSE](LICENSE)。
 
-本项目自身的代码尚未选定许可证。
+词典基于 [javaht/claude-desktop-zh-cn](https://github.com/javaht/claude-desktop-zh-cn) 1.4.39（MIT 许可，Copyright (c) 2025 javaht）。本项目合并并校验了其中的译文，修正了导航按钮“Forward”等 3 处译法，并补充 240 条。许可证和改动说明见 [licenses/](licenses/)。
 
 ## 免责声明
 

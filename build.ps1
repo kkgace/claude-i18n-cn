@@ -1,5 +1,5 @@
 # Builds ClaudeI18n.exe with the C# compiler that ships with Windows (.NET Framework 4)
-# and copies the disable script and licenses next to it.
+# and copies the disable script, LICENSE and third-party licenses next to it.
 #   .\build.ps1                  -> dist\ClaudeI18n.exe
 #   .\build.ps1 -OutDir <dir>    -> <dir>\ClaudeI18n.exe (relative to the current directory)
 # Keep this file ASCII-only so Windows PowerShell 5.1 reads it correctly.
@@ -24,8 +24,10 @@ $exe = [IO.Path]::Combine($dist, 'ClaudeI18n.exe')
 # The disable script's Chinese file name, spelled as code points to keep this file ASCII.
 $cmdName = (-join [char[]](0x505C, 0x7528, 0x4E2D, 0x6587, 0x63D2, 0x4EF6)) + '.cmd'
 $cmd = [IO.Path]::Combine($root, 'scripts', $cmdName)
+$projectLicense = [IO.Path]::Combine($root, 'LICENSE')
 $licenses = [IO.Path]::Combine($root, 'licenses')
 if (-not [IO.File]::Exists($cmd)) { throw "Missing disable script: $cmd" }
+if (-not [IO.File]::Exists($projectLicense)) { throw "Missing project license: $projectLicense" }
 $licenseFiles = @()
 if ([IO.Directory]::Exists($licenses)) { $licenseFiles = @([IO.Directory]::GetFiles($licenses, '*', [IO.SearchOption]::AllDirectories)) }
 if ($licenseFiles.Count -eq 0) { throw "No license files found in $licenses" }
@@ -81,6 +83,7 @@ try {
     }
 
     Copy-Output $cmd ([IO.Path]::Combine($dist, $cmdName))
+    Copy-Output $projectLicense ([IO.Path]::Combine($dist, 'LICENSE'))
     foreach ($f in $licenseFiles) {
         Copy-Output $f ([IO.Path]::Combine($dist, 'licenses', $f.Substring($licenses.Length + 1)))
     }
